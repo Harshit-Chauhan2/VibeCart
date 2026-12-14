@@ -1,0 +1,84 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+
+:root {
+  --espresso: #241B18;
+  --burnt-orange: #C65D3B;
+  --amber: #F2A65A;
+  --cream: #FFF4E8;
+  --beige: #E9D8C8;
+  --white: #FFFFFF;
+  --text: #30251F;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--text);
+}
+
+button, input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: min(1200px, 92%);
+  margin: auto;
+}
+
+.section {
+  padding: 70px 0;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(28px, 4vw, 42px);
+  color: var(--espresso);
+  margin-bottom: 12px;
+}
+
+.section-subtitle {
+  color: #806F64;
+  margin-bottom: 30px;
+}
+
+.primary-btn {
+  background: var(--burnt-orange);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 13px 24px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.primary-btn:hover {
+  background: var(--espresso);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 45px 0;
+  }
+}

@@ -1,0 +1,80 @@
+
+.promo-section {
+  padding: 55px 0;
+  background: #FFF4E8;
+}
+
+.promo-banner {
+  background: #241B18;
+  color: #FFF4E8;
+  min-height: 300px;
+  padding: 50px;
+  border-radius: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.promo-content {
+  position: relative;
+  z-index: 2;
+}
+
+.promo-content span {
+  color: #F2A65A;
+  letter-spacing: 2px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.promo-content h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(30px, 4vw, 48px);
+  margin: 15px 0;
+}
+
+.promo-content p {
+  color: #E9D8C8;
+  margin-bottom: 25px;
+}
+
+.promo-btn {
+  display: inline-block;
+  background: #C65D3B;
+  padding: 13px 23px;
+  color: white;
+  border-radius: 7px;
+  font-weight: 700;
+}
+
+.promo-decoration {
+  position: absolute;
+  right: 70px;
+  top: -100px;
+  width: 430px;
+  height: 430px;
+  border-radius: 50%;
+  background: #C65D3B;
+  display: grid;
+  place-items: center;
+}
+
+.promo-decoration span {
+  font-family: 'Playfair Display', serif;
+  font-size: 250px;
+  color: #F2A65A;
+  opacity: 0.8;
+}
+
+@media(max-width: 650px) {
+  .promo-banner {
+    padding: 30px 22px;
+  }
+
+  .promo-decoration {
+    right: -220px;
+    opacity: 0.25;
+  }
+}

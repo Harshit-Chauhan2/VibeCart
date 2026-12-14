@@ -1,0 +1,175 @@
+
+.shop-page {
+  min-height: 70vh;
+}
+
+.shop-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.shop-toolbar {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.shop-search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  background: white;
+  padding: 13px 17px;
+  border: 1px solid #E9D8C8;
+  border-radius: 9px;
+  color: #C65D3B;
+}
+
+.shop-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #30251F;
+}
+
+.shop-sort {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: white;
+  border: 1px solid #E9D8C8;
+  padding: 0 13px;
+  border-radius: 9px;
+  color: #C65D3B;
+}
+
+.shop-sort select {
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 12px 0;
+  color: #30251F;
+  max-width: 180px;
+}
+
+.shop-categories {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.category-btn {
+  border: 1px solid #E9D8C8;
+  background: white;
+  color: #30251F;
+  border-radius: 30px;
+  padding: 10px 19px;
+  transition: 0.2s;
+}
+
+.category-btn.selected,
+.category-btn:hover {
+  background: #C65D3B;
+  border-color: #C65D3B;
+  color: white;
+}
+
+.shop-result {
+  margin-bottom: 20px;
+  color: #806F64;
+  font-size: 14px;
+}
+
+.no-products {
+  text-align: center;
+  padding: 70px 20px;
+  background: white;
+  border-radius: 12px;
+}
+
+.no-products h2 {
+  margin-bottom: 10px;
+  color: #241B18;
+}
+
+.no-products p {
+  margin-bottom: 20px;
+  color: #806F64;
+}
+
+@media(max-width: 650px) {
+  .shop-toolbar {
+    flex-direction: column;
+  }
+
+  .shop-sort {
+    justify-content: space-between;
+    min-height: 48px;
+  }
+}
+
+/* Shop Search and Filter Styling */
+
+.shop-filters {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 30px 0;
+  flex-wrap: wrap;
+}
+
+.shop-filters input,
+.shop-filters select {
+  height: 48px;
+  padding: 0 16px;
+  border: 1px solid #E9D8C8;
+  border-radius: 9px;
+  background: #FFFFFF;
+  color: #30251F;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.shop-filters input {
+  flex: 1;
+  min-width: 220px;
+}
+
+.shop-filters input::placeholder {
+  color: #A18F83;
+}
+
+.shop-filters input:focus,
+.shop-filters select:focus {
+  border-color: #C65D3B;
+  box-shadow: 0 0 0 3px rgba(198, 93, 59, 0.12);
+}
+
+.shop-filters select {
+  min-width: 180px;
+  cursor: pointer;
+}
+
+.shop-result-count {
+  margin: 20px 0;
+  color: #806F64;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .shop-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .shop-filters input,
+  .shop-filters select {
+    width: 100%;
+    min-width: 0;
+  }
+}
