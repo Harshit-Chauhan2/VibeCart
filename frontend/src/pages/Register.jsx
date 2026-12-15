@@ -1,7 +1,7 @@
 
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import axios from "axios";
+import API from "../services/api";
 import { toast } from "react-toastify";
 import { useAuth } from "../context/AuthContext";
 import "./Login.css";
@@ -39,8 +39,8 @@ const Register = () => {
 
       const { confirmPassword, ...registerData } = formData;
 
-      const response = await axios.post(
-        "http://localhost:5000/api/auth/register",
+      const response = await API.post(
+        "/auth/register",
         registerData
       );
 
@@ -49,6 +49,8 @@ const Register = () => {
         navigate("/login");
       }
     } catch (error) {
+      console.error("Registration Error:", error);
+
       toast.error(
         error.response?.data?.message || "Registration failed."
       );
@@ -62,7 +64,9 @@ const Register = () => {
       <section className="auth-page">
         <div className="auth-container">
           <h2>You are already logged in.</h2>
-          <Link to="/" className="primary-btn">Go Home</Link>
+          <Link to="/" className="primary-btn">
+            Go Home
+          </Link>
         </div>
       </section>
     );
