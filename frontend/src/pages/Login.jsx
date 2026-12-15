@@ -1,7 +1,7 @@
 
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import axios from "axios";
+import API from "../services/api";
 import { toast } from "react-toastify";
 import { useAuth } from "../context/AuthContext";
 import "./Login.css";
@@ -30,8 +30,8 @@ const Login = () => {
     try {
       setLoading(true);
 
-      const response = await axios.post(
-        "http://localhost:5000/api/auth/login",
+      const response = await API.post(
+        "/auth/login",
         formData
       );
 
@@ -42,6 +42,8 @@ const Login = () => {
         navigate("/");
       }
     } catch (error) {
+      console.error("Login Error:", error);
+
       toast.error(
         error.response?.data?.message || "Login failed. Try again."
       );
